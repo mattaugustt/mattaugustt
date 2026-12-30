@@ -27,9 +27,9 @@
 
 - 💻 Atualmente sou **Assistente de Desenvolvimento** na **Digimap - Imagens de Satélites e Mapeamentos** (`@teamdevdigimap`), atuando no desenvolvimento de aplicações **WebGIS** (WMS, WMTS e WFS), integração de **APIs REST**, painéis de indicadores geoespaciais e socioambientais, rotinas de **ETL** e automações com apoio de **IA**.
 - 🛰️ Sou **Pesquisador de Iniciação Científica** no **Laboratório ESPAÇO (UFRJ)**, integrando o projeto **"Áreas Verdes"**, com pesquisas em séries temporais orbitais (Landsat), detecção de mudanças com **LandTrendr** no **Google Earth Engine**, infraestrutura verde urbana (**Regra 3-30-300**) e modelagem de resfriamento urbano (**InVEST Urban Cooling**).
-- 📄 Publiquei artigos na **Coleção Estudos Cariocas (IPP/RJ)** e trabalhos completos nos anais do **XXI SBSR**, **9º GeoPantanal (INPE)** e **VIII JGEOTEC**.
+- 📄 Publiquei artigos na **Coleção Estudos Cariocas (IPP/RJ)** e trabalhos completos nos anais do **XXI SBSR**, **XXII SBSR**, **9º GeoPantanal (INPE)** e **VIII JGEOTEC**.
 - 🏆 Premiado com **Menção Honrosa** na **15ª Semana de Integração Acadêmica da UFRJ (SIAC)** e na **Sessão de Sensoriamento Remoto da VIII JGEOTEC (UERJ)**, ambas em 2026.
-- 🎓 Atuei como monitor de **Geoprocessamento (2024.2 e 2026.2)** e **Projeto em Sensoriamento Remoto (2025.1)** na UFRJ, monitor de **Análise de Dados** no **Senac RJ / Resilia Educação (2024)** e integrante da ação de extensão **Programa Vila Residencial e Apreendendo à Cidadania Ativa (UFRJ)**.
+- 🎓 Atuei como monitor de **Geoprocessamento (2024.2 e 2026.2)** e **Projeto em Sensoriamento Remoto (2025.1)** na UFRJ, monitor de **Análise de Dados** no **Senac RJ / Resilia Educação (2024)** e, em 2025, fui integrante da ação de extensão **Programa Vila Residencial e Apreendendo à Cidadania Ativa (UFRJ)**.
 - 🌱 Atualmente estou aprofundando conhecimentos em **Inteligência Artificial** e **Machine Learning**.
 - 👯 Procuro colaborar em projetos de **WebGIS**, **Análise Espacial**, **Sensoriamento Remoto**, **Automação com Python** e **Desenvolvimento de Software**.
 - 💬 Pergunte-me sobre **Google Earth Engine**, **WebGIS**, **Processamento de Imagens**, **Séries Temporais de Satélite** e **Python**.
@@ -87,23 +87,23 @@
 ### 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mattaugustt&theme=dracula" alt="Resumo do perfil no GitHub de Matheus Augusto" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mattaugustt&theme=github_dark&bg_color=0D1B1E&title_color=2ECC71&text_color=E6F4F1&icon_color=38BDF8&chart_color=2ECC71&border_color=1F4E5F" alt="Resumo do perfil no GitHub de Matheus Augusto" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mattaugustt&theme=dracula" alt="Linguagens com mais commits no GitHub" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mattaugustt&theme=dracula&utcOffset=-3" alt="Horários de maior produtividade no GitHub (UTC-3)" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mattaugustt&theme=github_dark&bg_color=0D1B1E&title_color=2ECC71&text_color=E6F4F1&icon_color=38BDF8&chart_color=2ECC71&border_color=1F4E5F" alt="Linguagens com mais commits no GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mattaugustt&theme=github_dark&utcOffset=-3&bg_color=0D1B1E&title_color=2ECC71&text_color=E6F4F1&icon_color=38BDF8&chart_color=2ECC71&border_color=1F4E5F" alt="Horários de maior produtividade no GitHub (UTC-3)" />
 </p>
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-    <img src="https://streak-stats.demolab.com/?user=mattaugustt&theme=dracula&locale=pt_BR" alt="Sequência de contribuições no GitHub" />
+    <img src="https://streak-stats.demolab.com/?user=mattaugustt&locale=pt_BR&background=0D1B1E&border=1F4E5F&stroke=1F4E5F&ring=2ECC71&fire=2ECC71&currStreakNum=E6F4F1&sideNums=E6F4F1&currStreakLabel=38BDF8&sideLabels=38BDF8&dates=8FAAB3" alt="Sequência de contribuições no GitHub" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=mattaugustt&theme=dracula&area=true" alt="Gráfico de atividade recente no GitHub" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=mattaugustt&bg_color=0D1B1E&color=E6F4F1&line=2ECC71&point=38BDF8&area=true&area_color=2ECC71&title_color=2ECC71&border_color=1F4E5F&radius=5&custom_title=Atividade%20de%20Contribui%C3%A7%C3%B5es%20(30%20dias)" alt="Gráfico de atividade recente no GitHub" />
   </a>
 </p>
 
