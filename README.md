@@ -55,26 +55,25 @@
     <img src="https://img.shields.io/badge/GDAL-5CAE58?style=for-the-badge&logo=gdal&logoColor=white" alt="GDAL" />
     <img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet" />
     <img src="https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostGIS" />
-  </p>
-  <p>
+    <br />
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
     <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
     <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
     <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
     <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-    <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
     <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
     <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
-    <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-    <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+    <br />
+    <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
     <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
     <img src="https://custom-icon-badges.demolab.com/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
     <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMS42NTQuMTc0VjIuMzc3SDkuNjgydi41OGgxLjk3MlY1LjE2aC42OTZWMi45NTdoMS45N1YyLjM3N2gtMS45N1YuMTc0em02LjAzIDIuMjYybC0uMDAyIDIuNDM1aC0yLjIwM3YuNzU0aDIuMjAzbC4wMDIgMi40MzVoLjgxMmwtLjAwMi0yLjQzNWgyLjIwM3YtLjc1NGgtMi4yMDNsLjAwMi0yLjQzNXptLTEyLjExOC4wNTh2Mi4zNzdIMy4zNjN2Ljc1NGgyLjIwM3YyLjM3N2guODEyVjUuNjI1aDIuMjAzdi0uNzU0SDYuMzc4VjIuNDk0em01Ljk3MiA0LjkyOHYzLjgyNkg3Ljk0M3YxLjE2aDMuNTk1djMuODI2aDEuMjE4di0zLjgyNmgzLjU5NHYtMS4xNmgtMy41OTRWNy40MjJ6bTkuMzkzIDEuNzk3djIuMDg3aC0xLjkxNHYuNjM4aDEuOTE0djIuMDg3aC42OTZ2LTIuMDg3SDIzLjU0di0uNjM4aC0xLjkxM1Y5LjIxOXptLTE4Ljc4NS4wNTh2Mi4wMjlILjIzMnYuNjM4aDEuOTE0djIuMDI5aC42OTZ2LTIuMDI5aDEuOTEzdi0uNjM4SDIuODQyVjkuMjc3em0xNS41MzggNi40OTR2Mi40MzVoLTIuMjAzdi43NTRoMi4yMDN2Mi40MzVoLjgxMnYtMi40MzVoMi4yMDN2LS43NTRoLTIuMjAzdi0yLjQzNXptLTEyLjExOC4wNTh2Mi4zNzdIMy4zNjN2Ljc1NGgyLjIwM3YyLjM3N2guODEydi0yLjM3N2gyLjIwM3YtLjc1NEg2LjM3OHYtMi4zNzd6bTYuMDg4IDIuOTU3djIuMjAzSDkuNjgydi41OGgxLjk3MnYyLjIwM2guNjk2di0yLjIwM2gxLjk3di0uNThoLTEuOTd2LTIuMjAzeiIvPjwvc3ZnPg%3D%3D" alt="Tableau" />
     <img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white" alt="Looker Studio" />
+    <br />
+    <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+    <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+    <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
     <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </p>
