@@ -1,65 +1,109 @@
 <div align="center">
-  <h2>Olá! Eu sou o Matheus.</h2>
-  
+  <h1>Olá! Eu sou o Matheus Augusto 👋</h1>
+
   <p>
-    <b>Graduando em Ciências Matemáticas e da Terra (UFRJ)</b><br>
-    Ênfase em Sensoriamento Remoto e Geoprocessamento.<br>
-    Analista de Dados formado pelo Senac RJ.
+    <strong>Graduando em Ciências Matemáticas e da Terra (UFRJ)</strong> — Ênfase em Sensoriamento Remoto e Geoprocessamento<br />
+    Assistente de Desenvolvimento na <strong>Digimap</strong> (WebGIS &amp; APIs) • Pesquisador de IC no <strong>Laboratório ESPAÇO (UFRJ)</strong><br />
+    Analista de Dados (Senac RJ / Resilia)
   </p>
-  
+
   <p>
-    <a href="mailto:mataugusto1999@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-    <a href="https://instagram.com/mattaugustt"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-    <a href="https://www.linkedin.com/in/mattaugustt/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-    <a href="https://www.facebook.com/Mattaugustto/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" target="_blank"></a>
+    <a href="https://www.linkedin.com/in/mattaugustt/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:mataugusto1999@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+    <a href="https://instagram.com/mattaugustt"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+    <a href="https://www.facebook.com/Mattaugustto/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  </p>
+
+  <p>
+    <a href="https://orcid.org/0009-0009-9759-6691"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID 0009-0009-9759-6691" /></a>
+    <a href="https://scholar.google.com.br/citations?user=D334TFMAAAAJ&hl=pt-BR"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+    <a href="https://busca-cv-lattes.cnpq.br/curriculo/2029723524722140"><img src="https://img.shields.io/badge/Curr%C3%ADculo_Lattes-1A4E8A?style=for-the-badge&logo=bookstack&logoColor=white" alt="Currículo Lattes 2029723524722140" /></a>
   </p>
 </div>
 
-<br>
+---
 
---- 
+### 🧭 Sobre Mim
 
-- 🔭 Atualmente sou **Assistente de Desenvolvimento** na Digimap e **Pesquisador de Iniciação Científica** no Laboratório ESPAÇO (UFRJ).
-- 📚 Atuei como Monitor de **Geoprocessamento** e de **Projeto em Sensoriamento Remoto** na UFRJ e publiquei trabalhos nos anais do **SBSR** e na **Coleção Estudos Cariocas** sobre séries temporais com algoritmo LandTrendr.
-- 🎓 Atuei como Monitor no Curso de **Formação em Análise de Dados** do Senac RJ em parceria com a Resilia Educação.
-- 🌱 Atualmente estou aprofundando conhecimentos em **Inteligência Artificial**.
-- 👯 Procuro colaborar em projetos de **Análise espacial**, **Sensoriamento remoto**, **Automação com Python**, **Desenvolvimento de software**.
-- 💬 Pergunte-me sobre **Google Earth Engine**, **Processamento de Imagens** e **Python**.
+- 💻 Atualmente sou **Assistente de Desenvolvimento** na **Digimap - Imagens de Satélites e Mapeamentos** (`@teamdevdigimap`), atuando no desenvolvimento de aplicações **WebGIS** (WMS, WMTS e WFS), integração de **APIs REST**, painéis de indicadores geoespaciais e socioambientais, rotinas de **ETL** e automações com apoio de **IA**.
+- 🛰️ Sou **Pesquisador de Iniciação Científica** no **Laboratório ESPAÇO (UFRJ)**, integrando o projeto **"Áreas Verdes"**, com pesquisas em séries temporais orbitais (Landsat), detecção de mudanças com **LandTrendr** no **Google Earth Engine**, infraestrutura verde urbana (**Regra 3-30-300**) e modelagem de resfriamento urbano (**InVEST Urban Cooling**).
+- 📄 Publiquei artigos na **Coleção Estudos Cariocas (IPP/RJ)** e trabalhos completos nos anais do **XXI SBSR**, **9º GeoPantanal (INPE)** e **VIII JGEOTEC**.
+- 🏆 Premiado com **Menção Honrosa** na **15ª Semana de Integração Acadêmica da UFRJ (SIAC)** e na **Sessão de Sensoriamento Remoto da VIII JGEOTEC (UERJ)**, ambas em 2026.
+- 🎓 Atuei como monitor de **Geoprocessamento (2024.2 e 2026.2)** e **Projeto em Sensoriamento Remoto (2025.1)** na UFRJ, monitor de **Análise de Dados** no **Senac RJ / Resilia Educação (2024)** e integrante da ação de extensão **Programa Vila Residencial e Apreendendo à Cidadania Ativa (UFRJ)**.
+- 🌱 Atualmente estou aprofundando conhecimentos em **Inteligência Artificial** e **Machine Learning**.
+- 👯 Procuro colaborar em projetos de **WebGIS**, **Análise Espacial**, **Sensoriamento Remoto**, **Automação com Python** e **Desenvolvimento de Software**.
+- 💬 Pergunte-me sobre **Google Earth Engine**, **WebGIS**, **Processamento de Imagens**, **Séries Temporais de Satélite** e **Python**.
 - 😄 Pronomes: Ele/Dele.
 
 ---
 
 ### 🛠️ Ferramentas e Tecnologias
 
-* **Geotecnologias:** Google Earth Engine (JS/Python), ArcGIS e QGIS.
-* **Dados Espaciais:** Manipulação e análise de séries temporais de satélites (Landsat/Sentinel).
-* **Python:** Experiência com Pandas, GeoPandas, NumPy, Matplotlib e automação de scripts.
-* **Banco de Dados:** Nível intermediário em SQL (PostgreSQL e MySQL).
-* **Outras Linguagens:** R (Análise de Dados), PHP, HTML/CSS e noções de C/C++.
+- **Geotecnologias & Sensoriamento Remoto:** Google Earth Engine (JavaScript), QGIS (interface gráfica e PyQGIS), ArcGIS, GDAL e InVEST Urban Cooling.
+- **Dados Espaciais & Séries Temporais:** Processamento digital de imagens, análise de séries temporais orbitais (Landsat, Sentinel, MODIS), detecção de mudanças com **LandTrendr**, cálculo e análise de índices espectrais, validação amostral (AREA2) e serviços geoespaciais (WMS, WMTS e WFS).
+- **Desenvolvimento Web & WebGIS:** Python (Flask), PHP (Laravel), JavaScript (Leaflet e Turf.js), HTML5, CSS3, APIs REST e noções de C/C++.
+- **Análise de Dados, BI & Automação:** Python (Pandas, GeoPandas, NumPy, Matplotlib, Jupyter Notebook, rotinas de ETL e automação de scripts), R (RStudio, R Markdown e Quarto), Power BI, Tableau e Looker Studio.
+- **Bancos de Dados & Versionamento:** PostgreSQL / PostGIS, MySQL, Git e GitHub.
+
+<br />
+
+<div align="center">
+  <p>
+    <img src="https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge&logo=googleearthengine&logoColor=white" alt="Google Earth Engine" />
+    <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="QGIS" />
+    <img src="https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white" alt="ArcGIS" />
+    <img src="https://img.shields.io/badge/GDAL-5CAE58?style=for-the-badge&logo=gdal&logoColor=white" alt="GDAL" />
+    <img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet" />
+    <img src="https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostGIS" />
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+    <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+    <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
+    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
+    <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+    <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+    <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+    <img src="https://custom-icon-badges.demolab.com/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+    <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMS42NTQuMTc0VjIuMzc3SDkuNjgydi41OGgxLjk3MlY1LjE2aC42OTZWMi45NTdoMS45N1YyLjM3N2gtMS45N1YuMTc0em02LjAzIDIuMjYybC0uMDAyIDIuNDM1aC0yLjIwM3YuNzU0aDIuMjAzbC4wMDIgMi40MzVoLjgxMmwtLjAwMi0yLjQzNWgyLjIwM3YtLjc1NGgtMi4yMDNsLjAwMi0yLjQzNXptLTEyLjExOC4wNTh2Mi4zNzdIMy4zNjN2Ljc1NGgyLjIwM3YyLjM3N2guODEyVjUuNjI1aDIuMjAzdi0uNzU0SDYuMzc4VjIuNDk0em01Ljk3MiA0LjkyOHYzLjgyNkg3Ljk0M3YxLjE2aDMuNTk1djMuODI2aDEuMjE4di0zLjgyNmgzLjU5NHYtMS4xNmgtMy41OTRWNy40MjJ6bTkuMzkzIDEuNzk3djIuMDg3aC0xLjkxNHYuNjM4aDEuOTE0djIuMDg3aC42OTZ2LTIuMDg3SDIzLjU0di0uNjM4aC0xLjkxM1Y5LjIxOXptLTE4Ljc4NS4wNTh2Mi4wMjlILjIzMnYuNjM4aDEuOTE0djIuMDI5aC42OTZ2LTIuMDI5aDEuOTEzdi0uNjM4SDIuODQyVjkuMjc3em0xNS41MzggNi40OTR2Mi40MzVoLTIuMjAzdi43NTRoMi4yMDN2Mi40MzVoLjgxMnYtMi40MzVoMi4yMDN2LS43NTRoLTIuMjAzdi0yLjQzNXptLTEyLjExOC4wNTh2Mi4zNzdIMy4zNjN2Ljc1NGgyLjIwM3YyLjM3N2guODEydi0yLjM3N2gyLjIwM3YtLjc1NEg2LjM3OHYtMi4zNzd6bTYuMDg4IDIuOTU3djIuMjAzSDkuNjgydi41OGgxLjk3MnYyLjIwM2guNjk2di0yLjIwM2gxLjk3di0uNThoLTEuOTd2LTIuMjAzeiIvPjwvc3ZnPg%3D%3D" alt="Tableau" />
+    <img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white" alt="Looker Studio" />
+    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </p>
+</div>
 
 ---
 
-<br>
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="40" height="40" />
-</p>
-
-<br>
-
 <div align="center">
 
-### 📊 Stats
+### 📊 Estatísticas do GitHub
+
 <p align="center">
-  <a href="https://github.com/milesj/github-streak-stats">
-    <img src="https://streak-stats.demolab.com/?user=mattaugustt&theme=dracula" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mattaugustt&theme=dracula" alt="Resumo do perfil no GitHub de Matheus Augusto" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mattaugustt&theme=dracula" alt="Linguagens com mais commits no GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mattaugustt&theme=dracula&utcOffset=-3" alt="Horários de maior produtividade no GitHub (UTC-3)" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
+    <img src="https://streak-stats.demolab.com/?user=mattaugustt&theme=dracula&locale=pt_BR" alt="Sequência de contribuições no GitHub" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=mattaugustt&theme=dracula&area=true" alt="Gráfico de atividade recente no GitHub" />
   </a>
 </p>
 
